@@ -86,7 +86,7 @@
             Simulasi Interaktif Tekanan Hidrostatis
         </h1>
         <p class="text-center text-gray-600 mb-8">
-            Atur ketinggian air dan kedudukan lubang. Amati bahwa jarak pancaran (X) berbanding lurus dengan kedalaman air ($\mathbf{\sqrt{h}}$) dari permukaan.
+            Atur ketinggian air dan kedudukan lubang. Amati bahwa jarak pancaran (X) berbanding lurus dengan kedalaman air (h) dari permukaan.
         </p>
 
         <!-- Area Simulasi, diperluas untuk menampung penggaris 100 cm -->
